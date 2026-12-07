@@ -14,6 +14,6 @@ describe('App', () => {
     router.push('/')
     await router.isReady()
     const wrapper = mount(App, { global: { plugins: [router] } })
-    expect(wrapper.text()).toContain('UNCAN Central Platform')
+    expect(wrapper.text()).toContain('UNCAN-Connect')
   })
 })

@@ -4,6 +4,10 @@ Central platform of the [UNCAN.eu](https://uncan.eu) project, developed by BBMRI
 
 Built with Vue 3, TypeScript, Vite, Vue Router, Pinia and Tailwind CSS v4.
 
+## Design system
+
+Brand tokens, fonts and logos are wired into Tailwind; see [`design-system/README.md`](design-system/README.md).
+
 ## Development
 
 Requires Node.js `^22.18.0` or `>=24.12.0`.

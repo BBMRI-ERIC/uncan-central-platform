@@ -1,19 +1,23 @@
 <script setup lang="ts">
 import { RouterView } from 'vue-router'
+import { euDisclaimer, euFundingStatement, logos } from '@/brand'
 </script>
 
 <template>
-  <div class="flex min-h-screen flex-col bg-slate-50 text-slate-900">
-    <header class="border-b border-slate-200 bg-white">
+  <div class="flex min-h-screen flex-col">
+    <header class="border-b border-purple-grey">
       <div class="mx-auto max-w-6xl px-4 py-4">
-        <span class="text-lg font-semibold">UNCAN Central Platform</span>
+        <img :src="logos.euLockup" alt="UNCAN-Connect, funded by the European Union" class="h-14" />
       </div>
     </header>
     <main class="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
       <RouterView />
     </main>
-    <footer class="border-t border-slate-200 py-4 text-center text-sm text-slate-500">
-      BBMRI-ERIC · AGPL-3.0
+    <footer class="bg-light-purple">
+      <div class="mx-auto max-w-6xl space-y-1 px-4 py-4 text-disclaimer text-dark-purple">
+        <p>{{ euFundingStatement }}</p>
+        <p>{{ euDisclaimer }}</p>
+      </div>
     </footer>
   </div>
 </template>

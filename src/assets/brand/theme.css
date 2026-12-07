@@ -1,0 +1,54 @@
+/*
+ * UNCAN-Connect design tokens for Tailwind CSS v4.
+ * Source: design-system/tokens.json (keep the two in sync).
+ * Usage: bg-dark-purple, text-bright-purple, border-purple-grey, font-sans,
+ *        text-heading-1, text-body, text-disclaimer, uppercase text-section-label ...
+ */
+@import '@fontsource/carlito/400.css';
+@import '@fontsource/carlito/400-italic.css';
+@import '@fontsource/carlito/700.css';
+@import '@fontsource/carlito/700-italic.css';
+
+@theme {
+  /* Palette (published) */
+  --color-dark-purple: #39195e; /* headings, labels, emphasis, table headers, dark grounds */
+  --color-bright-purple: #7735c6; /* accent, links, highlights */
+  --color-purple-grey: #9f8eae; /* rules, quiet fills; large text only (3.0:1 on white) */
+  --color-light-purple: #f4effe; /* tints, alternating rows, panels */
+  --color-yellow: #ffb841; /* highlights on dark grounds; never body text on white */
+  --color-white: #ffffff;
+  /* Running text only, not part of the published palette */
+  --color-ink: #000000;
+
+  /* Typography: Calibri, with Carlito (bundled, metric-compatible) as fallback */
+  --font-sans: Calibri, Carlito, 'Segoe UI', Arial, sans-serif;
+  --font-light: 'Calibri Light', Calibri, Carlito, 'Segoe UI', Arial, sans-serif;
+
+  --text-heading-1: 21.33px; /* 16pt */
+  --text-heading-1--line-height: 1.22;
+  --text-heading-1--font-weight: 700;
+  --text-heading-2: 16px; /* 12pt */
+  --text-heading-2--line-height: 1.22;
+  --text-heading-2--font-weight: 700;
+  --text-section-label: 14.67px; /* 11pt, combine with `uppercase` */
+  --text-section-label--line-height: 1.83;
+  --text-body: 14.67px; /* 11pt */
+  --text-body--line-height: 1.83;
+  --text-body-light: 16px; /* 12pt, use with font-light */
+  --text-body-light--line-height: 1.5;
+  --text-disclaimer: 8.67px; /* 6.5pt */
+  --text-disclaimer--line-height: 1.22;
+
+  /* Spacing */
+  --spacing-paragraph-after: 10.67px; /* 8pt */
+  --spacing-page-margin: 96px; /* 1 inch */
+}
+
+@layer base {
+  body {
+    @apply bg-white font-sans text-body text-ink;
+  }
+  a {
+    @apply text-bright-purple;
+  }
+}

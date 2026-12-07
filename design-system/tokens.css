@@ -1,0 +1,73 @@
+/* UNCAN-Connect — generated from tokens.json */
+:root, [data-theme="light"] {
+  --dark-purple: #39195e; /* Primary brand colour (HEX 39195E). Headings, section labels, bold emphasis in body copy, bullet markers, table header fills and the footer disclaimer. Text on `white` (14.2:1) and `light-purple` (12.6:1). Ground for the darker-background logo. */
+  --bright-purple: #7735c6; /* Accent (HEX 7735C6). Links, highlights, chart series and accent fills. Passes as text on `white` (6.8:1) and `light-purple` (6.0:1); `white` text on it reads at 6.8:1. */
+  --purple-grey: #9f8eae; /* Secondary neutral (HEX 9F8EAE). Rules, dividers, inactive chart series and quiet fills. Only 3.0:1 on `white`: use for marks and large text (24px+), never body copy. `dark-purple` text on it reads at 4.7:1. */
+  --light-purple: #f4effe; /* Tint (HEX F4EFFE). Alternating table rows, panel and callout backgrounds, slide grounds. Pair with `dark-purple` or `ink` text. */
+  --yellow: #ffb841; /* Highlight (HEX FFB841). Document-title line on covers, subtitle lines on slides, bullet accents. On `dark-purple` it reads at 8.3:1. On `white` it is only 1.7:1, as the source templates use it: keep it to large display lines and decoration there, never body text. */
+  --white: #ffffff; /* Page and slide background (HEX FFFFFF); text on `dark-purple` (14.2:1) and `bright-purple` (6.8:1). */
+  --ink: #000000; /* Body copy, as set in the deliverable template (Calibri 11pt black). On `white` and `light-purple`. Not part of the published palette; use it only for running text. */
+}
+:root {
+  --paragraph-after: 10.67px; /* 8pt space after each paragraph in deliverables. */
+  --page-margin: 96px; /* 72pt (1 inch) left and right page margin in the deliverable template. */
+  --radius-none: 0; /* Square corners everywhere: tables, colour fields, slide panels and cover blocks. */
+  --font-sans: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+  --font-light: "Calibri Light", Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+  --text-heading-1: 700 21.33px/1.22 var(--font-sans); /* Calibri Bold 16pt in `dark-purple`. Numbered chapter headings. */
+  --text-heading-2: 700 16px/1.22 var(--font-sans); /* Calibri Bold 12pt in `dark-purple`. Numbered sub-sections. */
+  --text-section-label: 400 14.67px/1.83 var(--font-sans); /* Calibri 11–12pt, uppercase, in `dark-purple`. Unnumbered labels inside a section. */
+  --text-body: 400 14.67px/1.83 var(--font-sans); /* Calibri 11pt, 1.5-line spacing, in `ink`. Running text in deliverables and reports. */
+  --text-body-bold: 700 14.67px/1.83 var(--font-sans); /* Calibri Bold 11pt in `dark-purple`. Emphasis inside body copy. */
+  --text-body-light: 300 16px/1.5 var(--font-light); /* Calibri Light 12pt. Secondary text, captions and slide body where a lighter colour of type is wanted. */
+  --text-disclaimer: 400 8.67px/1.22 var(--font-sans); /* Calibri 6.5pt in `dark-purple`. The EU disclaimer in every page footer. */
+}
+.heading-1 {
+  font-family: var(--font-sans);
+  font-size: 21.33px;
+  line-height: 1.22;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.heading-2 {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.22;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.section-label {
+  font-family: var(--font-sans);
+  font-size: 14.67px;
+  line-height: 1.83;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 14.67px;
+  line-height: 1.83;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-bold {
+  font-family: var(--font-sans);
+  font-size: 14.67px;
+  line-height: 1.83;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.body-light {
+  font-family: var(--font-light);
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.disclaimer {
+  font-family: var(--font-sans);
+  font-size: 8.67px;
+  line-height: 1.22;
+  font-weight: 400;
+  letter-spacing: 0;
+}

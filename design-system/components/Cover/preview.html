@@ -1,0 +1,57 @@
+<!-- @dsCard height=300 -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { background: var(--white, #ffffff); }
+  .cover { position: relative; width: 960px; height: 300px; overflow: hidden; background: var(--white, #ffffff); }
+  .art { position: absolute; left: 480px; top: 0; width: 480px; height: 300px; display: block; }
+  .text { position: absolute; left: 48px; bottom: 40px; max-width: 400px; }
+  .name { margin: 0; font-family: var(--font-sans, Calibri, Carlito, "Segoe UI", Arial, sans-serif); font-weight: 700; font-size: 96px; line-height: .95; letter-spacing: 0; color: var(--dark-purple, #39195e); }
+  .tag { margin: 16px 0 0; font-family: var(--font-sans, Calibri, Carlito, "Segoe UI", Arial, sans-serif); font-size: 14px; line-height: 1.4; color: var(--bright-purple, #7735c6); }
+  .dark { fill: var(--dark-purple, #39195e); }
+  .bright { fill: var(--bright-purple, #7735c6); }
+  .grey { fill: var(--purple-grey, #9f8eae); }
+  .yellow { fill: var(--yellow, #ffb841); }
+  .tint { fill: var(--light-purple, #f4effe); }
+  .link { stroke: var(--purple-grey, #9f8eae); stroke-width: 1.5; fill: none; }
+  .block { rx: var(--radius-none, 0); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <svg class="art" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!--
+      blocks: dark-purple 320x300 slab, bright-purple 96x204 (page-margin wide), purple-grey 96x96, yellow 96x96 corner — square, radius-none
+      arrangement: one tall dark slab bleeding off top, right and bottom, with a purple column and a yellow corner as satellites
+      pattern: literal motif, the logo's network globe and trailing dots — "decentralised collaborative network": nodes in yellow/light-purple joined by purple-grey hairlines, three yellow dots rising off the top-right
+      scales: block sides = page-margin (96px) and multiples; corners radius-none; links 1.5px purple-grey
+    -->
+    <rect class="grey block" x="64" y="0" width="96" height="96"/>
+    <rect class="bright block" x="64" y="96" width="96" height="204"/>
+    <rect class="dark block" x="160" y="0" width="320" height="300"/>
+    <rect class="yellow block" x="384" y="204" width="96" height="96"/>
+    <line class="link" x1="196" y1="232" x2="250" y2="128"/>
+    <line class="link" x1="250" y1="128" x2="318" y2="196"/>
+    <line class="link" x1="250" y1="128" x2="300" y2="64"/>
+    <line class="link" x1="300" y1="64" x2="364" y2="118"/>
+    <line class="link" x1="318" y1="196" x2="364" y2="118"/>
+    <line class="link" x1="250" y1="128" x2="364" y2="118"/>
+    <circle class="tint" cx="196" cy="232" r="7"/>
+    <circle class="yellow" cx="250" cy="128" r="10"/>
+    <circle class="tint" cx="318" cy="196" r="6"/>
+    <circle class="tint" cx="300" cy="64" r="6"/>
+    <circle class="yellow" cx="364" cy="118" r="8"/>
+    <circle class="yellow" cx="398" cy="78" r="5"/>
+    <circle class="yellow" cx="422" cy="50" r="4"/>
+    <circle class="yellow" cx="440" cy="28" r="3"/>
+  </svg>
+  <div class="text">
+    <h1 class="name">UNCAN-<br>Connect</h1>
+    <p class="tag">Decentralized collaborative network for cancer research</p>
+  </div>
+</div>
+</body>
+</html>

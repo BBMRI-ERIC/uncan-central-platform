@@ -1,0 +1,70 @@
+{
+  "manifestVersion": 3,
+  "name": "UNCAN-Connect",
+  "namespace": "UNCANConnect",
+  "files": [
+    "assets/Logos/README.md",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "uncan-connect-logo-master.png",
+        "uncan-connect-logo-dark-bg.png",
+        "uncan-connect-eu-lockup.png",
+        "funded-by-eu-emblem.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/uncan-connect-logo-master.png",
+          "id": "29019b740dfa3110ca4a3c6a9d59f1a2"
+        },
+        {
+          "path": "assets/Logos/uncan-connect-logo-dark-bg.png",
+          "id": "20c642a66d5fea361066915037c4d3a7"
+        },
+        {
+          "path": "assets/Logos/uncan-connect-eu-lockup.png",
+          "id": "501f831e507aa61c14f35531d4303e3e"
+        },
+        {
+          "path": "assets/Logos/funded-by-eu-emblem.png",
+          "id": "d29150b34106f10a83b43169c08ef2b1"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Logos/funded-by-eu-emblem.png": {
+        "store": "blob",
+        "id": "d29150b34106f10a83b43169c08ef2b1",
+        "bytes": 18567,
+        "type": "image/png"
+      },
+      "assets/Logos/uncan-connect-eu-lockup.png": {
+        "store": "blob",
+        "id": "501f831e507aa61c14f35531d4303e3e",
+        "bytes": 74593,
+        "type": "image/png"
+      },
+      "assets/Logos/uncan-connect-logo-dark-bg.png": {
+        "store": "blob",
+        "id": "20c642a66d5fea361066915037c4d3a7",
+        "bytes": 35499,
+        "type": "image/png"
+      },
+      "assets/Logos/uncan-connect-logo-master.png": {
+        "store": "blob",
+        "id": "29019b740dfa3110ca4a3c6a9d59f1a2",
+        "bytes": 65226,
+        "type": "image/png"
+      }
+    },
+    "blobBytesUsed": 193885
+  }
+}
